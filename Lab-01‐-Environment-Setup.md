@@ -1,13 +1,7 @@
-In this lab, I set up the systems I will use for this course and ran several commands.
+In this lab, I set up the systems I will use for this course and ran several commands. The two virtual machines I set up were VMware and Proxmox, the latter of which I used for the majority of this lab. In Proxmox, I cabled the 2 network adapters of my VM's firewall, then assigned interfaces and IP addresses to them. Next, I created a new account inside the virtual machine, gave it admin permissions, and modified the IPv4 settings to establish a connection. After this, I logged into pfSense and changed the hostname, domain, and DNS server.
 
-The two virtual machines I set up were VMware and Proxmox, the latter of which I used for the majority of this lab.
+The pfSense interface on fw01 displays 17 options; each has a specific number to enter to select that option. If you want to ping somebody, you need to choose option 8, which gives you a shell to execute the ping. From there, you just type in where you want the ping to go.
 
-In Proxmox, I cabled the 2 network adapters of my VM's firewall, then assigned interfaces and IP addresses to them.
+To access PowerShell, you must either search for it or go into a command prompt. A down arrow should be at the top of the screen. Clicking that will display an option to use PowerShell. PowerShell works very similarly to a command prompt in that it follows the same input/output formula. The hostname command displays the name of your device, while the whoami command shows your username. The ipconfig/all command allows you to see all of the information regarding your device's IP configuration and Ethernet adapter.
 
-Next, I created a new account inside the virtual machine, gave it admin permissions, and modified the IPv4 settings to establish a connection.
-
-After this, I logged into pfSense and changed the hostname, domain, and DNS server.
-
-With everything set up, I moved on to the screenshots.
-
-
+The only part of this lab I did in VMware was when I navigated to the website of my college. Doing this could only be done on Chrome, which only my VMware virtual box had. The tracert command describes how ping packets travel between your local device and the wider area network. I used this command on my college's website, which took 12 hops, meaning that it passed through 12 IP addresses.
