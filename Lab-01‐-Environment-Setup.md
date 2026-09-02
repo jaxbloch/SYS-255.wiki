@@ -6,4 +6,8 @@ In Proxmox, I cabled the 2 network adapters of my VM's firewall, then assigned i
 
 Next, I created a new account inside the virtual machine, gave it admin permissions, and modified the IPv4 settings to establish a connection.
 
+After this, I logged into pfSense and changed the hostname, domain, and DNS server.
+
+With everything set up, I moved on to the screenshots.
+
 
