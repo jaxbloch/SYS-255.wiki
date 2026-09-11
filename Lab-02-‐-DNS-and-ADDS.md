@@ -1,0 +1,1 @@
+Active Directory Domain Services, or ADDS, is the core directory service in Microsoft Windows networks to manage users, computers, and security policies. 
