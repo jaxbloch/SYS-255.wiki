@@ -1,3 +1,17 @@
+Linux Lab
+
+How to set a static IP address on Linux (via nmtui)
+
+Type nmtui into the command line
+
+Select Edit a connection
+
+Change the IPv4 configuration from Automatic to Manual
+
+Enter your desired IP address, gateway, and DNS server
+
+Apply any changes by restarting the interface
+
 There are a lot of Linux commands out there, some of which you use every day, and some that you may never use. 
 
 Here are five new Linux commands:
