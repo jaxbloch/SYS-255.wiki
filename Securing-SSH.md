@@ -2,6 +2,5 @@ There are several benefits and risks associated with giving a user total adminis
 
 I did multiple things to disable root remote access. First, I went into the sshd_config file, where I changed the directives PermitRootLogin and PasswordAuthentication to no. Next, I went into the etc/passwd file and set the root's shell from /bin/bash to /sbin/nologin.
 
-var/log/btmp shows a list of failed login records
-journalctl -u sshd shows login records for the specific user
+var/log/btmp shows a list of failed login records, while journalctl -u sshd shows login records for the specific user.
 
