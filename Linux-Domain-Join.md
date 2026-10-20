@@ -7,3 +7,9 @@ Once these things are done, you will need to install the required packages that 
 
 For this specific Linux OS, run this command: sudo yum install realmd oddjob oddjob-mkhomedir sssd adcli krb5-workstation samba-common-tools
 
+Check to see if your Linux system can locate the AD domain by running: sudo realm discover yourdomain.com
+
+To join the domain, run the following command on an account with elevated privileges: sudo realm join --user=administrator yourdomain.com
+
+Confirm the integration is active by running: sudo realm list
+
